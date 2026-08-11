@@ -5,13 +5,16 @@ import Nav from "./Nav";
 import Footer from "./Footer";
 
 // The live /privacy-policy document is standalone: it ships its own minimal
-// header and no site footer. Everywhere else gets the shared Nav + Footer.
+// header and no site footer. /region-blocked goes bare too — every nav link
+// would just bounce a blocked visitor back to the same wall.
+const BARE_ROUTES = ["/privacy-policy", "/region-blocked"];
+
 export default function SiteChrome({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const bare = usePathname() === "/privacy-policy";
+  const bare = BARE_ROUTES.includes(usePathname());
 
   if (bare) return <>{children}</>;
 
