@@ -771,10 +771,10 @@ html.gc-on input, html.gc-on textarea, html.gc-on [contenteditable="true"]{curso
    ADMIN CONSOLE (/admin) — the working side of the arena: a staff-only
    signup ledger + access gate. Reuses the public HUD vocabulary (stathud
    rails, filter pills, hud-panel glass) with denser, data-first spacing.
-   Top padding clears the fixed .navbar from concept.css (logo + countdown
-   rows): its bottom edge lands near 200px on mobile, ~240px on desktop.
+   Top padding clears the fixed .navbar from concept.css (logo row): its
+   bottom edge lands near 135px on mobile, ~156px on desktop.
    ========================================================================= */
-.admin-shell{max-width:1180px;margin:0 auto;padding:220px var(--gutter) var(--space-12);display:grid;gap:18px;align-content:start}
+.admin-shell{max-width:1180px;margin:0 auto;padding:180px var(--gutter) var(--space-12);display:grid;gap:18px;align-content:start}
 .admin-head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--space-3);flex-wrap:wrap;margin-bottom:6px}
 .admin-head .kicker{margin-bottom:12px}
 .admin-title{font-family:var(--font-display);font-weight:800;text-transform:uppercase;color:var(--ink);font-size:var(--text-3xl);line-height:1;margin:0}
@@ -827,7 +827,7 @@ html.gc-on input, html.gc-on textarea, html.gc-on [contenteditable="true"]{curso
 .ledger-foot b{color:var(--accent);font-weight:600}
 
 /* ---- access gate (/admin/login) ---- */
-.gate-wrap{min-height:70vh;display:grid;place-items:start center;padding:220px var(--gutter) var(--space-12)}
+.gate-wrap{min-height:70vh;display:grid;place-items:start center;padding:180px var(--gutter) var(--space-12)}
 .gate{width:min(100%,400px);overflow:hidden}
 .gate-strip{height:5px;background:linear-gradient(90deg,var(--accent),var(--gold))}
 .gate-body{padding:var(--space-5);display:grid;gap:var(--space-4)}

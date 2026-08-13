@@ -91,18 +91,12 @@
 }
 .signup-btn-image{width:90px}
 .signup-btn span{line-height:1}
-.nav-countdown{
-  display:flex;justify-content:center;align-items:center;
-  margin-top:12px;gap:10px;
-  color:var(--color-white);font-size:1.2rem;font-weight:700;
-  text-shadow:0 0 8px #ff8800,0 0 16px #ff0000;
-}
 
 /* =========================================================================
    HERO
    ========================================================================= */
 .bo-home .hero{
-  position:relative;margin-top:150px;
+  position:relative;margin-top:110px;
   width:100vw;left:50%;transform:translateX(-50%);
 }
 .bo-home .hero-image{width:100%}
@@ -110,22 +104,6 @@
   content:"";position:absolute;left:0;right:0;bottom:0;height:120px;
   background:linear-gradient(to bottom,rgba(255,255,255,0),var(--color-white));
   pointer-events:none;
-}
-
-/* =========================================================================
-   COUNTDOWN (in-page, unused by markup but kept for parity)
-   ========================================================================= */
-.bo-home .countdown-section{position:relative;z-index:10;margin-top:-25px;padding:20px 12px 40px}
-.bo-home .countdown{display:flex;justify-content:center;align-items:flex-start;gap:6px}
-.bo-home .count-item{display:flex;flex-direction:column;align-items:center}
-.bo-home .count-item span{
-  color:var(--color-orange);font-size:3rem;font-weight:900;line-height:1;
-  text-shadow:0 0 10px rgba(255,122,24,.9),0 0 20px rgba(255,122,24,.7),0 0 35px rgba(255,122,24,.5);
-}
-.bo-home .count-item small{margin-top:6px;color:#d0d0d0;font-size:.7rem;letter-spacing:1px}
-.bo-home .colon{
-  margin-top:2px;color:var(--color-orange);font-size:2.5rem;font-weight:900;
-  text-shadow:0 0 10px rgba(255,122,24,.9),0 0 20px rgba(255,122,24,.7);
 }
 
 /* =========================================================================
@@ -432,18 +410,10 @@
   }
   .desktop-nav a:hover{color:var(--color-orange)}
   .signup-btn{flex-shrink:0}
-  .nav-countdown{margin-top:10px;text-align:center;font-size:3rem}
 
   /* hero */
-  .bo-home .hero{display:flex;justify-content:center;margin-top:150px}
+  .bo-home .hero{display:flex;justify-content:center;margin-top:68px}
   .bo-home .hero-image{width:100%;max-width:1920px}
-
-  /* countdown */
-  .bo-home .countdown-section{padding:40px 20px 60px}
-  .bo-home .countdown{margin-top:-30px;gap:16px}
-  .bo-home .count-item span{font-size:4.5rem}
-  .bo-home .count-item small{margin-top:8px;font-size:.9rem;letter-spacing:2px}
-  .bo-home .colon{margin-top:4px;font-size:3.8rem}
 
   /* trailer */
   .bo-home .trailer-section{display:flex;justify-content:center;padding:0 2rem 5rem}
@@ -534,5 +504,5 @@
    The navbar is position:fixed site-wide. The home hero offsets itself, but
    inner pages start at the top, so clear the fixed navbar there.
    ========================================================================= */
-.page-top{padding-top:195px}
-@media (min-width:992px){ .page-top{padding-top:270px} }
+.page-top{padding-top:155px}
+@media (min-width:992px){ .page-top{padding-top:190px} }

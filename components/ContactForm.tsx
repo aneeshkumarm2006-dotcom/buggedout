@@ -23,7 +23,7 @@ const KINDS = [
     label: "Feedback",
     hint: "Ideas, praise, things we broke",
     subject: "Feedback headline",
-    subjectPlaceholder: "e.g. The countdown looks great on mobile",
+    subjectPlaceholder: "e.g. The events page looks great on mobile",
     message: "Your feedback",
     messagePlaceholder:
       "What did you love, what fell flat, what should we do next? All of it helps.",
