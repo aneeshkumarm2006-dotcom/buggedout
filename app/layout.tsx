@@ -6,6 +6,7 @@ import SiteChrome from "@/components/SiteChrome";
 import SignupProvider from "@/components/SignupProvider";
 import RevealObserver from "@/components/RevealObserver";
 import { ROUTES } from "@/lib/copy";
+import { SITE_URL } from "@/lib/site";
 
 // Orbitron drives display headings + HUD labels (--font-mono aliases it in CSS);
 // Exo 2 carries body copy. Matches the new client homepage's type system.
@@ -23,7 +24,7 @@ const body = Exo_2({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://buggedout.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: ROUTES.home.title,
     template: "%s",
