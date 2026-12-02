@@ -85,7 +85,8 @@
 .signup-btn{
   display:flex;flex-direction:column;justify-content:center;align-items:center;
   width:150px;padding:12px 18px;gap:6px;
-  background:var(--color-black);color:var(--color-white);
+  /* Client-picked fluorescent green (7525LF), sampled from their swatch. */
+  background:#16EA15;color:var(--color-black);
   border-radius:var(--radius-sm);
   font-family:var(--font-heading),sans-serif;font-weight:700;
 }
