@@ -90,7 +90,13 @@
   border-radius:var(--radius-sm);
   font-family:var(--font-heading),sans-serif;font-weight:700;
 }
-.signup-btn-image{width:90px}
+/* Thin black outline + soft shadow so the gold script reads on the green. */
+.signup-btn-image{
+  width:90px;
+  filter:drop-shadow(1px 0 0 #000) drop-shadow(-1px 0 0 #000)
+    drop-shadow(0 1px 0 #000) drop-shadow(0 -1px 0 #000)
+    drop-shadow(0 2px 2px rgba(0,0,0,.5));
+}
 .signup-btn span{line-height:1}
 
 /* =========================================================================
